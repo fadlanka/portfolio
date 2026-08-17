@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fadlan Kamal's personal portfolio: software engineering, AI experiments, mobile and web projects, and a learning journey toward meaningful digital products.">
+  <title>Fadlan Kamal | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#hero" aria-label="Fadlan Kamal home">Fadlan Kamal</a>
+      <div class="nav-links">
+        <a href="#story" data-i18n="nav.story">Story</a>
+        <a href="#projects" data-i18n="nav.projects">Projects</a>
+        <a href="#growth" data-i18n="nav.growth">Growth</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </div>
+      <button class="language-toggle" type="button" aria-label="Switch language" aria-pressed="false">
+        <span class="lang-option active" data-lang-label="en">EN</span>
+        <span class="lang-divider" aria-hidden="true"></span>
+        <span class="lang-option" data-lang-label="id">ID</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="hero" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-i18n="hero.eyebrow">Software Engineering Student</p>
+        <h1 id="hero-title" data-i18n="hero.title">I build software to understand problems better.</h1>
+        <p class="hero-lede" data-i18n="hero.lede">I'm Fadlan Kamal, a Software Engineering student exploring AI, mobile, backend, and product thinking through projects that teach me how to build, evaluate, and improve.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects" data-i18n="hero.primaryCta">View projects</a>
+          <a class="button secondary" href="#contact" data-i18n="hero.secondaryCta">Contact me</a>
+        </div>
+      </div>
+      <div class="portrait-panel reveal" aria-label="Portrait placeholder">
+        <div class="portrait-frame">
+          <img class="portrait-photo" src="assets/foto formal.jpg" alt="Formal portrait photo of Fadlan Kamal">
+        </div>
+        <p data-i18n="hero.caption">A portfolio about learning through building, testing ideas, and improving from feedback.</p>
+      </div>
+    </section>
+
+    <section class="story section" id="story" aria-labelledby="story-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="story.eyebrow">My Story</p>
+        <h2 id="story-title" data-i18n="story.title">From making software work to asking why it should exist.</h2>
+      </div>
+      <div class="story-grid">
+        <article class="story-card reveal">
+          <span>01</span>
+          <h3 data-i18n="story.card1.title">Started with code</h3>
+          <p data-i18n="story.card1.body">My journey began in software engineering, learning how to turn logic, data, and interfaces into working applications.</p>
+        </article>
+        <article class="story-card reveal">
+          <span>02</span>
+          <h3 data-i18n="story.card2.title">Explored different systems</h3>
+          <p data-i18n="story.card2.body">Mobile apps, backend services, databases, AI retrieval, testing, and event data work helped me see software from different angles.</p>
+        </article>
+        <article class="story-card reveal">
+          <span>03</span>
+          <h3 data-i18n="story.card3.title">Shifted toward users</h3>
+          <p data-i18n="story.card3.body">I started asking who uses the product, what problem it solves, and how the experience could become clearer and more useful.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="projects.eyebrow">Selected Projects</p>
+        <h2 id="projects-title" data-i18n="projects.title">Five projects that shaped how I learn.</h2>
+        <p data-i18n="projects.intro">Each project represents a different kind of learning: research, workflow, backend logic, operational responsibility, and product experimentation.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project spotlight reveal">
+          <div class="project-media logo-media bunda-media">
+            <img src="assets/Bunda-sehat.png" alt="Bunda Sehat project logo" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="project1.type">Final Project / Academic Research</p>
+            <h3 data-i18n="project1.title">Bunda Sehat - AI Health Education Chatbot</h3>
+            <p data-i18n="project1.body">A Telegram-based educational chatbot focused on stunting-prevention and maternal-child health information. The important story was not simply building an AI chatbot, but comparing retrieval approaches and evaluating whether a more advanced system actually improved answer quality.</p>
+            <dl class="project-details">
+              <div><dt data-i18n="label.role">Role</dt><dd data-i18n="project1.role">AI / Software Engineer</dd></div>
+              <div><dt data-i18n="label.built">What I built</dt><dd data-i18n="project1.built">Naive RAG and Advanced RAG experiments using LangChain, ChromaDB, BM25, RRF, reranking, Gemini, Docker, n8n, and RAGAS evaluation.</dd></div>
+              <div><dt data-i18n="label.learned">What I learned</dt><dd data-i18n="project1.learned">AI development depends on retrieval quality, context, evaluation, safety, and real user needs, not only model choice.</dd></div>
+            </dl>
+            <div class="tags" aria-label="Technologies">
+              <span>Python</span><span>LangChain</span><span>ChromaDB</span><span>BM25</span><span>RAGAS</span><span>Docker</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-media healthcare-visual" role="img" aria-label="Healthcare workflow blocks"></div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="project2.type">Academic / Software Engineering Project</p>
+            <h3 data-i18n="project2.title">Telkom Medika - Digital Campus Healthcare Platform</h3>
+            <p data-i18n="project2.body">A healthcare platform for online patient registration, doctor scheduling, consultation history, patient information, and administrative web management.</p>
+            <dl class="project-details">
+              <div><dt data-i18n="label.role">Role</dt><dd data-i18n="project2.role">Mobile & Web Developer</dd></div>
+              <div><dt data-i18n="label.built">What I built</dt><dd data-i18n="project2.built">Worked across the Flutter mobile app and Laravel web/backend ecosystem using REST API and MySQL.</dd></div>
+              <div><dt data-i18n="label.learned">What I learned</dt><dd data-i18n="project2.learned">A complete product experience connects interface, application logic, API, database, and user workflow.</dd></div>
+            </dl>
+            <div class="tags"><span>Flutter</span><span>Laravel</span><span>REST API</span><span>MySQL</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-media image-media project-slider smarttelco-slider" data-slider aria-label="MySmartTelco project screenshots">
+            <div class="slider-track">
+              <figure class="slide logo-slide active">
+                <img src="assets/logo-mysmarttelco.png" alt="MySmartTelco logo" loading="lazy">
+              </figure>
+              <figure class="slide">
+                <img src="assets/smarttelco_magang_2.png" alt="MySmartTelco loan application form screen" loading="lazy">
+              </figure>
+              <figure class="slide">
+                <img src="assets/smarttelco_magang.png" alt="MySmartTelco authentication and reset password flow screens" loading="lazy">
+              </figure>
+            </div>
+            <button class="slider-button previous" type="button" data-slider-prev aria-label="Show previous MySmartTelco screenshot"></button>
+            <button class="slider-button next" type="button" data-slider-next aria-label="Show next MySmartTelco screenshot"></button>
+            <div class="slider-dots" aria-hidden="true">
+              <span class="active"></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="project3.type">Academic / Software Engineering Project</p>
+            <h3 data-i18n="project3.title">MySmartTelco - Digital Loan Application</h3>
+            <p data-i18n="project3.body">A mobile and backend system for user information, loan applications, installment calculations, and schedule generation.</p>
+            <dl class="project-details">
+              <div><dt data-i18n="label.role">Role</dt><dd data-i18n="project3.role">Mobile & Backend Developer</dd></div>
+              <div><dt data-i18n="label.built">What I built</dt><dd data-i18n="project3.built">Implemented API communication, PostgreSQL integration, form population, loan selection, tenor handling, and installment schedule logic.</dd></div>
+              <div><dt data-i18n="label.learned">What I learned</dt><dd data-i18n="project3.learned">Many user-facing problems come from invisible layers: API errors, data constraints, dependencies, and application state.</dd></div>
+            </dl>
+            <div class="tags"><span>React Native</span><span>Node.js</span><span>Express.js</span><span>PostgreSQL</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-media logo-media">
+            <img src="assets/Logo_PKKMB.png" alt="PKKMB Telkom University logo" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="project4.type">University Event / Organizational Experience</p>
+            <h3 data-i18n="project4.title">PKKMB Telkom University - Student Data Management</h3>
+            <p data-i18n="project4.body">Handling student-related data for a large-scale university event involving more than 7,000 students.</p>
+            <dl class="project-details">
+              <div><dt data-i18n="label.role">Role</dt><dd data-i18n="project4.role">Data Management & Event Support</dd></div>
+              <div><dt data-i18n="label.built">What I built</dt><dd data-i18n="project4.built">Supported data organization, accuracy checks, communication, and event operations.</dd></div>
+              <div><dt data-i18n="label.learned">What I learned</dt><dd data-i18n="project4.learned">Real-world problem solving also needs responsibility, teamwork, communication, and operational thinking.</dd></div>
+            </dl>
+            <div class="tags"><span>Data Organization</span><span>Teamwork</span><span>Operations</span><span>Accuracy</span></div>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project-media image-media">
+            <img src="assets/startup-matakuliah.png" alt="EvenTelu dashboard interface showing event summary cards and ticket activity" loading="lazy">
+          </div>
+          <div class="project-copy">
+            <p class="project-type" data-i18n="project5.type">Academic / Product Experiment</p>
+            <h3 data-i18n="project5.title">EvenTelu - Campus Event Management Platform</h3>
+            <p data-i18n="project5.body">An event platform for discovering campus activities, creating events, managing registrations, and supporting organizer workflows through a Laravel-based API.</p>
+            <dl class="project-details">
+              <div><dt data-i18n="label.role">Role</dt><dd data-i18n="project5.role">Backend / API Developer</dd></div>
+              <div><dt data-i18n="label.built">What I built</dt><dd data-i18n="project5.built">Implemented API flows for authentication, event CRUD, registration handling, payment proof uploads, quota checks, and role-based access for admin, organizer, and participant users.</dd></div>
+              <div><dt data-i18n="label.learned">What I learned</dt><dd data-i18n="project5.learned">Event products need more than attractive listings: they depend on access rules, data relationships, validation, and clear workflows between participants and organizers.</dd></div>
+            </dl>
+            <div class="tags"><span>Laravel</span><span>PHP</span><span>Sanctum</span><span>REST API</span><span>MySQL</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="explore section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="skills.eyebrow">What I Explore</p>
+        <h2 id="skills-title" data-i18n="skills.title">Skills grouped by curiosity, not by claims of expertise.</h2>
+      </div>
+      <div class="skills-grid reveal">
+        <article><h3 data-i18n="skills.software">Software Development</h3><p>Python, JavaScript, Java, SQL</p></article>
+        <article><h3 data-i18n="skills.backend">Backend & Data</h3><p>Node.js, Express.js, REST API, PostgreSQL, MySQL</p></article>
+        <article><h3 data-i18n="skills.mobile">Mobile</h3><p>Flutter, React Native</p></article>
+        <article><h3 data-i18n="skills.ai">AI / LLM</h3><p>RAG, LangChain, ChromaDB, BM25, RRF, Cross-Encoder, Gemini, RAGAS</p></article>
+        <article><h3 data-i18n="skills.quality">Quality & Engineering</h3><p>Functional Testing, UAT, Test Planning, SRS, SDD, Git, CI/CD</p></article>
+      </div>
+    </section>
+
+    <section class="journey section" aria-labelledby="journey-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="journey.eyebrow">Learning Journey</p>
+        <h2 id="journey-title" data-i18n="journey.title">The questions became more important over time.</h2>
+      </div>
+      <ol class="timeline reveal">
+        <li><span data-i18n="journey.item1">How do I make this software work?</span></li>
+        <li><span data-i18n="journey.item2">How do mobile, backend, APIs, and databases connect?</span></li>
+        <li><span data-i18n="journey.item3">What happens when real data and real workflows enter the system?</span></li>
+        <li><span data-i18n="journey.item4">How do we know an AI answer is actually useful?</span></li>
+        <li><span data-i18n="journey.item5">How can I build products that are clearer, kinder, and more meaningful?</span></li>
+      </ol>
+    </section>
+
+    <section class="growth section" id="growth" aria-labelledby="growth-title">
+      <div class="growth-inner reveal">
+        <p class="eyebrow" data-i18n="growth.eyebrow">Next Direction</p>
+        <h2 id="growth-title" data-i18n="growth.title">I want to grow where technology meets creativity, teamwork, and real people.</h2>
+        <p data-i18n="growth.body">The direction I am growing toward is not only writing code, but learning how to identify meaningful problems, collaborate across disciplines, prototype ideas, receive feedback, and improve products with users in mind.</p>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="contact.eyebrow">Contact</p>
+        <h2 id="contact-title" data-i18n="contact.title">Open to portfolio review, collaboration, and software opportunities.</h2>
+        <p data-i18n="contact.body">The links below are prepared as placeholders until the final URLs and email are provided.</p>
+      </div>
+      <div class="contact-links reveal">
+        <a href="#" aria-label="Email placeholder">Email <span>muhfadlan.kamal@gmail.com</span></a>
+        <a href="https://github.com/fadlanka" target="_blank" rel="noopener noreferrer" aria-label="GitHub placeholder">GitHub <span>github.com/fadlanka</span></a>
+        <a href="https://www.linkedin.com/in/fadlankamal/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn placeholder">LinkedIn <span>linkedin.com/in/fadlankamal/</span></a>
+        <a href="assets/CV_Muhammad_Fadlan_Kamal_SE.pdf" target="_blank" rel="noopener noreferrer" aria-label="Project documents placeholder">Documents <span>my resume</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-i18n="footer.text">Built with HTML, CSS, and vanilla JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
